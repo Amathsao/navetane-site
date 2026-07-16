@@ -1,0 +1,48 @@
+{
+  "teams": [
+    {
+      "id": "t2",
+      "name": "ASC Diambars",
+      "zone": "Zone 1"
+    },
+    {
+      "id": "t3",
+      "name": "ASC Fajar",
+      "zone": "Zone 1"
+    },
+    {
+      "id": "t4",
+      "name": "ASC Teranga",
+      "zone": "Zone 2"
+    },
+    {
+      "id": "t_mrmunxksutpr",
+      "name": "ASC JAD",
+      "zone": "zone 3"
+    }
+  ],
+  "matches": [
+    {
+      "id": "m1",
+      "teamA": "ASC Jamm",
+      "teamB": "ASC Diambars",
+      "date": "2026-07-18",
+      "heure": "16:30",
+      "lieu": "Stade municipal - Terrain 2",
+      "prix": 500,
+      "isLive": true,
+      "youtubeId": ""
+    },
+    {
+      "id": "m_mrmvblc7875j",
+      "teamA": "YAKAR",
+      "teamB": "JAD",
+      "date": "11111-11-11",
+      "heure": "11:01",
+      "lieu": "DDDDD",
+      "prix": 500,
+      "isLive": true,
+      "youtubeId": "Yj1-loNqDCo"
+    }
+  ]
+}

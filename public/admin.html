@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Zone Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <div class="wrap">
+    <nav>
+      <div class="logo">
+        <div class="logo-mark"></div>
+        <div class="logo-text">Zone<span>Live</span> <span style="color:var(--muted); font-size:12px;">/ ADMIN</span></div>
+      </div>
+      <div class="navlinks">
+        <a href="/">Voir le site</a>
+        <a href="#" id="logoutLink" style="display:none;">Se déconnecter</a>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ÉCRAN DE CONNEXION -->
+  <div class="admin-shell" id="loginScreen">
+    <div class="card" style="max-width:380px; margin:40px auto;">
+      <h2 class="sec-title" style="font-size:20px; margin-bottom:6px;">Connexion admin</h2>
+      <label>Mot de passe</label>
+      <input type="password" id="passwordInput" placeholder="••••••••">
+      <div style="margin-top:16px;">
+        <button class="btn-primary" id="loginBtn">Se connecter</button>
+      </div>
+      <div class="error" id="loginError"></div>
+    </div>
+  </div>
+
+  <!-- PANNEAU ADMIN -->
+  <div class="admin-shell" id="adminScreen" style="display:none;">
+
+    <div class="card">
+      <h2 class="sec-title" style="font-size:20px;">Ajouter un match</h2>
+      <div class="row">
+        <div>
+          <label>Équipe A</label>
+          <input id="mTeamA" placeholder="ASC Jamm">
+        </div>
+        <div>
+          <label>Équipe B</label>
+          <input id="mTeamB" placeholder="ASC Diambars">
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label>Date</label>
+          <input id="mDate" type="date">
+        </div>
+        <div>
+          <label>Heure</label>
+          <input id="mHeure" type="time">
+        </div>
+      </div>
+      <label>Lieu</label>
+      <input id="mLieu" placeholder="Stade municipal - Terrain 2">
+      <div class="row">
+        <div>
+          <label>Prix (FCFA)</label>
+          <input id="mPrix" type="number" value="500">
+        </div>
+        <div>
+          <label>ID vidéo YouTube (direct ou rediffusion)</label>
+          <input id="mYoutubeId" placeholder="ex: dQw4w9WgXcQ">
+        </div>
+      </div>
+      <div class="checkbox-row">
+        <input type="checkbox" id="mIsLive">
+        <label style="margin:0;" for="mIsLive">Ce match est EN DIRECT maintenant</label>
+      </div>
+      <div style="margin-top:16px;">
+        <button class="btn-primary" id="addMatchBtn">Ajouter le match</button>
+      </div>
+      <div class="error" id="matchError"></div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="font-size:20px;">Matchs</h2>
+      <div id="matchesAdminList"></div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="font-size:20px;">Ajouter une équipe</h2>
+      <div class="row">
+        <div>
+          <label>Nom de l'équipe</label>
+          <input id="tName" placeholder="ASC Baraka">
+        </div>
+        <div>
+          <label>Zone</label>
+          <input id="tZone" placeholder="Zone 1">
+        </div>
+      </div>
+      <div style="margin-top:16px;">
+        <button class="btn-primary" id="addTeamBtn">Ajouter l'équipe</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 class="sec-title" style="font-size:20px;">Équipes</h2>
+      <div id="teamsAdminList"></div>
+    </div>
+
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>

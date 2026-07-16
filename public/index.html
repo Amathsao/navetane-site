@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zone Live — Navétane en direct</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <div class="wrap">
+    <nav>
+      <div class="logo">
+        <div class="logo-mark"></div>
+        <div class="logo-text">Zone<span>Live</span></div>
+      </div>
+      <div class="navlinks">
+        <a href="#direct">En direct</a>
+        <a href="#programme">Programme</a>
+        <a href="#equipes">Équipes</a>
+      </div>
+    </nav>
+  </div>
+
+  <header class="wrap" id="direct">
+    <div class="board" style="margin-bottom:8px;">
+      <div class="board-top">
+        <span class="live-tag" id="liveTag" style="display:none;"><span class="live-dot"></span> EN DIRECT</span>
+        <span id="liveMeta" class="pill"></span>
+      </div>
+      <div class="player-wrap" id="playerWrap">
+        <div class="player-empty">Aucun match en direct pour le moment.<br>Reviens ici à l'heure du prochain match.</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section" id="programme">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Programme des matchs</h2>
+        <span class="sec-sub">MIS À JOUR EN DIRECT</span>
+      </div>
+      <div class="matches" id="matchesList">
+        <div class="match-card">Chargement…</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="equipes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Équipes</h2>
+      </div>
+      <div class="teams-grid" id="teamsList">
+        <div class="team-card">Chargement…</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">Zone Live — le navétane en direct, depuis le terrain.</div>
+  </footer>
+
+  <script src="/js/site.js"></script>
+</body>
+</html>
